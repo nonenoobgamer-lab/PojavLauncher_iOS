@@ -47,7 +47,7 @@ PojavLauncher can be sideloaded in many ways. Our recommended solution is to ins
 
 For iOS/iPadOS 17.0: Unfortunately,the above process will not work. It is required that you must use [TrollRestore](https://github.com/JJTech0130/TrollRestore). Any versions above iOS/iPadOS 17.0 will NOT be supported (as of December 23, 2024).
 
-If you cannot, [AltStore](https://altstore.io) and [SideStore](https://sidestore.io) are your next best options.
+If you cannot, [AltStore](https://altstore.io), [SideStore](https://sidestore.io), and [BeamIPA](https://beamipa.app/install?repo=PojavLauncherTeam/PojavLauncher_iOS) (macOS & Windows desktop sideloading) are your next best options.
 - Signing services that do not use your UDID (and use distribution certificates) are not supported, as PojavLauncher requires capabilities they do not allow. However, if you do managed to gain access to a Development certificate, due to it having the necessary entitlement (being com.apple.security.get-task-allow) to attach a debugger to the running process (enabling JIT), you may use a Development certificate.
   
 - Only install sideloading software and PojavLauncher from trusted sources. We are not responsible for any harm caused by using unofficial software.
